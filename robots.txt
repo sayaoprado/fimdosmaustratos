@@ -1,0 +1,37 @@
+# ════════════════════════════════════════════════════════
+# robots.txt — Fim dos Maus-Tratos
+# https://fimdosmaustratos.com.br
+# ════════════════════════════════════════════════════════
+
+# Todos os robôs de busca: permitir indexação da página principal
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /favicon.svg
+
+# Bloquear arquivos internos/operacionais
+Disallow: /uploads/pasted-*
+Disallow: /screenshots/
+Disallow: /*.dc.html$
+Disallow: /*-print-*
+
+# Bloquear bots de AI scraping não autorizados
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# Sitemap
+Sitemap: https://fimdosmaustratos.com.br/sitemap.xml

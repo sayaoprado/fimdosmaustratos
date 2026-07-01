@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- ════ PÁGINA PRINCIPAL ════ -->
+  <url>
+    <loc>https://fimdosmaustratos.com.br/</loc>
+    <lastmod>2025-06-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Imagens para indexação no Google Images -->
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/fimdosmaustratos-mqsdjph6.jpg</image:loc>
+      <image:title>Campanha Fim dos Maus-Tratos — Proteção Animal Brasil</image:title>
+      <image:caption>Abaixo-assinado nacional pela proteção animal — mais de 78.000 assinaturas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/uploads/fimdosmaustratos2-24367d39.jpg</image:loc>
+      <image:title>Animais abandonados nas ruas do Brasil — Fim dos Maus-Tratos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/uploads/fimdosmaustratos3-4f5b053d.jpg</image:loc>
+      <image:title>Campanha de proteção animal — Fim dos Maus-Tratos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/uploads/Ativo%204.png</image:loc>
+      <image:title>Logo Fim dos Maus-Tratos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/ricardo-franc-a-mqtqbobn.jpg</image:loc>
+      <image:title>Ricardo França — Fundador do Movimento Fim dos Maus-Tratos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/uploads/renata%20abreu-fdfccd3c.jpg</image:loc>
+      <image:title>Renata Abreu — Deputada Federal, Apoiadora do Fim dos Maus-Tratos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://fimdosmaustratos.com.br/uploads/gabriel%20abreu-0a411db9.jpg</image:loc>
+      <image:title>Gabriel Abreu — Coordenador da Campanha Fim dos Maus-Tratos</image:title>
+    </image:image>
+
+    <!-- Hreflang: somente PT-BR disponível -->
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fimdosmaustratos.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fimdosmaustratos.com.br/"/>
+  </url>
+
+  <!-- ════ POLÍTICA E TERMOS ════ -->
+  <!-- noindex na página, mas incluída no sitemap para rastreabilidade -->
+  <url>
+    <loc>https://fimdosmaustratos.com.br/politica-e-termos</loc>
+    <lastmod>2025-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fimdosmaustratos.com.br/politica-e-termos"/>
+  </url>
+
+</urlset>

@@ -1,0 +1,63 @@
+# ════════════════════════════════════════════════════════
+# netlify.toml — Fim dos Maus-Tratos
+# Para: Netlify Hosting
+# ════════════════════════════════════════════════════════
+
+[build]
+  publish = "."
+
+# Redireciona HTTP → HTTPS automaticamente
+[[redirects]]
+  from = "http://fimdosmaustratos.com.br/*"
+  to   = "https://fimdosmaustratos.com.br/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.fimdosmaustratos.com.br/*"
+  to   = "https://fimdosmaustratos.com.br/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fimdosmaustratos.com.br/*"
+  to   = "https://fimdosmaustratos.com.br/:splat"
+  status = 301
+  force = true
+
+# Rota principal
+[[redirects]]
+  from   = "/"
+  to     = "/index.html"
+  status = 200
+
+# Headers de segurança (complementam o _headers)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+
+# Cache longo para assets estáticos
+[[headers]]
+  for = "/uploads/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, immutable"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, immutable"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, immutable"
+
+[[headers]]
+  for = "/support.js"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
